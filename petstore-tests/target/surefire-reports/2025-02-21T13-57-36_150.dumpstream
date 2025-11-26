@@ -1,0 +1,5 @@
+# Created at 2025-02-21T13:57:36.626
+Boot Manifest-JAR contains absolute paths in classpath 'E:\Worskpace_Thiago\Prova_Teste_API_1\petstore-tests\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
